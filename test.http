@@ -1,0 +1,19 @@
+
+####
+//GET http://localhost:4004/odata/v4/catalog/Books
+
+
+POST http://localhost:4004/odata/v4/catalog/Books
+Content-Type: application/json
+
+{
+  "title": "The Great Gatsby",
+  "author": "",
+  "price": -90.99,
+    "publishedDate": "1925-04-10T00:00:00Z",
+   "digitalCopy": true
+}
+
+######
+
+GET http://localhost:4004/odata/v4/catalog/Header?$expand=item_details
